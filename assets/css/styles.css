@@ -1,0 +1,29 @@
+:root {
+  --bg: #05070d;
+  --surface: #121826;
+  --muted: #9ea7bb;
+  --cyan: #10bdf2;
+  --pink: #f607b4;
+  --yellow: #ffe100;
+  --text: #f8f9ff;
+}
+* { box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; background: var(--bg); color: var(--text); }
+.hero-script { font-family: 'Playfair Display', serif; font-size: 2rem; }
+.hero-section { min-height: 85vh; background: radial-gradient(circle at 10% 10%, rgba(246,7,180,.35), transparent 30%), radial-gradient(circle at 90% 0%, rgba(16,189,242,.3), transparent 40%), #03050a; }
+.section-light { background: #ddd; color: #101018; }
+.section-box { max-width: 900px; border: 2px solid #3b3b3b; border-radius: 2rem; background: rgba(255,255,255,.65); }
+.process-card { border: 1px solid rgba(255,255,255,.6); border-radius: 1rem; min-height: 140px; padding: 1rem; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+.process-card span { background: #fff; color: #000; width: 32px; height: 32px; border-radius: 50%; display:grid; place-items:center; margin-bottom:.6rem; }
+.services-section { background: linear-gradient(180deg, #010308, #090d18); }
+.service-card { border: 0; border-radius: 1rem; overflow: hidden; transition: transform .25s ease, box-shadow .25s ease; }
+.service-card:hover { transform: translateY(-8px); box-shadow: 0 16px 40px rgba(0,0,0,.4); }
+.service-card img { height: 200px; object-fit: cover; }
+.btn-cyan { background: var(--cyan); color: #fff; border: none; }
+.btn-cyan:hover { background: #0ea4d2; color: #fff; }
+.footer { background: #000; }
+.form-card { background: var(--surface); border: 1px solid rgba(255,255,255,.08); border-radius: 1rem; }
+.progress { height: 12px; background: #2d2f39; }
+@media (max-width: 768px) {
+  .display-1 { font-size: 3.5rem; }
+}
